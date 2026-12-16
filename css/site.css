@@ -82,11 +82,15 @@ body::after {
     padding: 8px 16px;
     border-radius: 12px;
     transition: background 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
 }
 
 .site-nav a:hover,
 .site-nav a.active {
     background: linear-gradient(135deg, #FFB6C1 0%, #FFC0CB 100%);
+    color: #6B3A5B;
 }
 
 .header {
@@ -97,29 +101,6 @@ body::after {
 
 .header--home {
     margin-bottom: 32px;
-}
-
-.header h1 {
-    font-family: 'Fredoka One', cursive;
-    font-size: 3.5rem;
-    font-weight: 400;
-    margin-bottom: 10px;
-    text-shadow:
-        2px 2px 0px rgba(255, 182, 193, 0.65),
-        0 8px 20px rgba(139, 74, 107, 0.25);
-    animation: bounce 3s ease-in-out infinite;
-    color: #FFFFFF;
-    letter-spacing: 1px;
-}
-
-.header h1 a {
-    color: inherit;
-    text-decoration: none;
-}
-
-@keyframes bounce {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-4px); }
 }
 
 .header p,
@@ -236,6 +217,7 @@ body::after {
     vertical-align: middle;
     max-width: 80px;
     height: auto;
+    image-rendering: pixelated;
     animation: float 3s ease-in-out infinite;
     margin-left: 15px;
 }
@@ -376,25 +358,6 @@ body::after {
     border-radius: 14px;
 }
 
-.mini-game-card {
-    display: grid;
-    grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
-    gap: 28px;
-    align-items: stretch;
-    margin-bottom: 50px;
-    padding: 34px;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 240, 245, 0.96) 100%);
-    border: 2px solid #F3C6D2;
-    border-radius: 18px;
-    box-shadow: 0 6px 24px rgba(219, 39, 119, 0.14);
-}
-
-.mini-game-copy {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
 .eyebrow {
     color: #8B4A6B;
     font-size: 0.85rem;
@@ -402,311 +365,6 @@ body::after {
     letter-spacing: 0.12em;
     margin-bottom: 8px;
     text-transform: uppercase;
-}
-
-.mini-game-copy h2 {
-    font-family: 'Fredoka One', cursive;
-    color: #2C3E50;
-    font-size: 2.2rem;
-    font-weight: 400;
-    margin-bottom: 12px;
-    text-shadow: 1px 1px 0px rgba(255, 182, 193, 0.55);
-}
-
-.mini-game-copy p {
-    color: #2C3E50;
-    font-size: 1.05rem;
-    font-weight: 600;
-    line-height: 1.6;
-}
-
-.mini-game-actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 18px;
-}
-
-.game-start-button {
-    appearance: none;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 1rem;
-}
-
-.game-start-button:disabled {
-    cursor: not-allowed;
-    opacity: 0.75;
-}
-
-.mini-game-status {
-    color: #8B4A6B;
-    font-weight: 700;
-}
-
-.mini-game-panel {
-    display: flex;
-    flex-direction: column;
-    min-height: 280px;
-    overflow: hidden;
-    background:
-        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.8) 0 8%, transparent 9%),
-        linear-gradient(180deg, #DFF8FF 0%, #FFF0F5 100%);
-    border: 2px solid #BFE3E8;
-    border-radius: 16px;
-    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55);
-}
-
-.mini-game-stats {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 12px 16px;
-    color: #2C3E50;
-    font-weight: 700;
-    background: rgba(255, 255, 255, 0.75);
-    border-bottom: 2px dashed #F3C6D2;
-}
-
-.sakura-game-field {
-    position: relative;
-    flex: 1;
-    min-height: 220px;
-    overflow: hidden;
-    cursor: crosshair;
-}
-
-.sakura-target {
-    position: absolute;
-    top: -44px;
-    width: 44px;
-    height: 44px;
-    border: 0;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.4);
-    color: #FF7FB5;
-    cursor: pointer;
-    font-family: Arial, sans-serif;
-    font-size: 1.65rem;
-    line-height: 1;
-    text-shadow:
-        0 2px 0 #FFFFFF,
-        0 0 8px rgba(255, 127, 181, 0.65);
-    transform: translateY(0) rotate(0deg);
-    animation: sakura-target-fall var(--fall-duration, 2.8s) linear forwards;
-}
-
-.sakura-target:hover,
-.sakura-target:focus-visible {
-    background: rgba(255, 255, 255, 0.8);
-    outline: 3px solid #DDA0DD;
-}
-
-@keyframes sakura-target-fall {
-    to {
-        transform: translateY(270px) rotate(260deg);
-    }
-}
-
-.games-intro,
-.games-footer-note,
-.game-more-links {
-    margin-bottom: 40px;
-}
-
-.game-breadcrumb {
-    font-size: 0.9rem;
-    font-weight: 700;
-    color: #8B4A6B;
-    margin-bottom: 1rem;
-}
-
-.game-breadcrumb a {
-    color: inherit;
-}
-
-.game-hub-grid {
-    margin-bottom: 40px;
-}
-
-.game-hub-card .eyebrow {
-    margin-bottom: 6px;
-}
-
-.game-hub-card .project-title {
-    font-size: 1.75rem;
-}
-
-.game-page-card {
-    margin-bottom: 40px;
-}
-
-.sakura-game-field-tall {
-    min-height: 320px;
-}
-
-.sakura-game-field-tall .sakura-target {
-    animation-name: sakura-target-fall-tall;
-}
-
-@keyframes sakura-target-fall-tall {
-    to {
-        transform: translateY(340px) rotate(260deg);
-    }
-}
-
-.reaction-pad-tall {
-    min-height: 280px;
-}
-
-@media (min-width: 900px) {
-    .game-page-card {
-        grid-template-columns: minmax(0, 0.75fr) minmax(360px, 1.25fr);
-    }
-}
-
-.keypop-field {
-    position: relative;
-    flex: 1;
-    min-height: 200px;
-    overflow: hidden;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 240, 245, 0.5) 100%);
-}
-
-.keypop-cap {
-    position: absolute;
-    top: 12px;
-    width: 56px;
-    height: 56px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 12px;
-    background: linear-gradient(180deg, #FFFFFF 0%, #F0F0F0 55%, #D8D8D8 100%);
-    border: 3px solid #C8C8C8;
-    box-shadow:
-        0 5px 0 #B0B0B0,
-        0 8px 12px rgba(0, 0, 0, 0.15);
-    animation: keypop-drop 2.2s linear forwards;
-    transition: transform 0.15s ease, opacity 0.15s ease;
-}
-
-.keypop-cap-letter {
-    font-family: 'Fredoka One', cursive;
-    font-size: 1.5rem;
-    color: #2C3E50;
-}
-
-.keypop-cap-popped {
-    transform: scale(1.25);
-    opacity: 0;
-    background: linear-gradient(180deg, #FFD1DC 0%, #FFB6C1 100%);
-}
-
-.keypop-cap-missed {
-    opacity: 0;
-    transform: translateY(20px);
-    background: linear-gradient(180deg, #FFE4E1 0%, #FFC0CB 100%);
-}
-
-@keyframes keypop-drop {
-    to {
-        transform: translateY(170px);
-    }
-}
-
-.keypop-input-label,
-.scramble-input-label {
-    display: block;
-    padding: 8px 16px 0;
-    color: #8B4A6B;
-    font-size: 0.85rem;
-    font-weight: 700;
-}
-
-.keypop-input,
-.scramble-input {
-    width: calc(100% - 32px);
-    margin: 6px 16px 14px;
-    padding: 12px 14px;
-    border: 2px solid #F3C6D2;
-    border-radius: 12px;
-    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: #2C3E50;
-    background: rgba(255, 255, 255, 0.9);
-}
-
-.keypop-input:focus,
-.scramble-input:focus {
-    outline: 3px solid #DDA0DD;
-}
-
-.keypop-input:disabled,
-.scramble-input:disabled {
-    opacity: 0.65;
-    cursor: not-allowed;
-}
-
-.reaction-pad {
-    flex: 1;
-    min-height: 200px;
-    margin: 0;
-    border: 0;
-    border-radius: 0 0 18px 18px;
-    font-family: 'Fredoka One', cursive;
-    font-size: 1.6rem;
-    color: #2C3E50;
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease;
-}
-
-.reaction-pad-idle {
-    background: #F5F5F5;
-    cursor: default;
-}
-
-.reaction-pad-waiting {
-    background: #C0392B;
-    color: #FFFFFF;
-}
-
-.reaction-pad-ready {
-    background: #27AE60;
-    color: #FFFFFF;
-}
-
-.reaction-pad-false {
-    background: #E74C3C;
-    color: #FFFFFF;
-    cursor: default;
-}
-
-.reaction-pad-done {
-    background: #B0E0E6;
-    cursor: default;
-}
-
-.scramble-panel {
-    align-items: center;
-    text-align: center;
-}
-
-.scramble-word {
-    font-family: 'Fredoka One', cursive;
-    font-size: 2.4rem;
-    letter-spacing: 0.2em;
-    color: #2C3E50;
-    margin: 24px 16px 8px;
-    text-shadow: 2px 2px 0 #FFB6C1;
-}
-
-.scramble-input {
-    max-width: 320px;
-    text-align: center;
-    letter-spacing: 0.15em;
 }
 
 .projects {
@@ -918,6 +576,14 @@ body::after {
     color: #445566;
     line-height: 1.6;
     font-weight: 400;
+}
+
+/* inline blob cat emotes, sized to the surrounding text */
+.emote {
+    display: inline-block;
+    width: auto;
+    height: 1.5em;
+    vertical-align: -0.4em;
 }
 
 .faq-item p a {
@@ -1509,6 +1175,9 @@ body::after {
     color: #8B4A6B;
     text-decoration: none;
     font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
 }
 
 .footer-links a:hover {
@@ -1530,10 +1199,6 @@ body::after {
 }
 
 @media (max-width: 768px) {
-    .header h1 {
-        font-size: 2.5rem;
-    }
-
     .faq-wrap {
         padding: 22px 18px;
     }
@@ -1586,19 +1251,10 @@ body::after {
         padding: 30px;
     }
 
-    .mini-game-card {
-        grid-template-columns: 1fr;
-        padding: 28px;
-    }
-
     .discord-callout {
         align-items: flex-start;
         flex-direction: column;
         padding: 28px;
-    }
-
-    .mini-game-stats {
-        flex-wrap: wrap;
     }
 
     .site-nav {
@@ -1659,4 +1315,77 @@ body::after {
     .chrono-event-desc {
         font-size: 0.8rem;
     }
+}
+
+.blog { max-width: 800px; margin: 0 auto 40px; }
+.entry { padding: 18px 0; border-bottom: 2px dashed #F3C6D2; }
+.entry:last-of-type { border-bottom: 0; }
+.content-card .entry h3 { margin: 2px 0 4px; }
+.content-card .entry h3 a { text-decoration: none; }
+.content-card .entry h3 a:hover { text-decoration: underline; }
+.content-card .entry p { margin: 0; }
+.home-block { margin-bottom: 40px; }
+.home-block.blog { max-width: none; }
+.content-card .home-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 0; }
+.home-actions .btn { margin: 0; }
+.content-card a.btn { color: #8B4A6B; }
+.content-card a.btn-secondary { color: #3D5A73; }
+.content-card ul.listing-grid { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+.listing-grid li { margin: 0; }
+.listing-grid img { display: block; width: 100%; height: auto; border-radius: 12px; border: 2px solid #F3C6D2; margin-bottom: 6px; }
+.listing-grid .post-meta { display: block; }
+.steam-tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; margin-left: 8px; border-radius: 999px; background: #1B2838; color: #FFFFFF; font-size: 0.8rem; font-weight: 700; vertical-align: middle; }
+.guide-head > .steam-tag { margin: 0 0 10px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.guide-icon { width: 72px; height: 72px; object-fit: contain; border-radius: 10px; }
+.entry:has(.guide-icon) { display: grid; grid-template-columns: 72px minmax(0, 1fr); column-gap: 16px; align-content: start; }
+.entry:has(.guide-icon) > * { grid-column: 2; }
+.entry:has(.guide-icon) > .guide-icon { grid-column: 1; grid-row: 1 / span 3; }
+.guide-head .guide-icon { float: right; margin: 0 0 12px 16px; }
+
+/* Homepage greeter and falling petals (js/home.js) */
+.greeter { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 18px; }
+.greeter-mascot { flex: none; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 16px; }
+.greeter-mascot img { display: block; width: 104px; height: 102px; image-rendering: pixelated; }
+.greeter-mascot:focus-visible { outline: 3px solid #8B4A6B; outline-offset: 4px; }
+.greeter-mascot.is-hopping { animation: hop 0.45s ease; }
+.greeter-title { font-family: 'Fredoka One', cursive; font-weight: 400; font-size: 2.4rem; line-height: 1.1; color: #8B4A6B; text-shadow: 2px 2px 0 #FFD9E4; margin: 0 0 10px; }
+.greeter .greeter-bubble { position: relative; display: inline-block; margin: 0; font-size: 1rem; padding: 9px 16px; background: #FFFFFF; border: 2px solid #F3C6D2; border-radius: 14px; color: #2C3E50; font-weight: 700; }
+.greeter-bubble::before { content: ''; position: absolute; left: -8px; top: 50%; width: 12px; height: 12px; margin-top: -6px; background: #FFFFFF; border-left: 2px solid #F3C6D2; border-bottom: 2px solid #F3C6D2; transform: rotate(45deg); }
+@keyframes hop { 40% { transform: translateY(-12px); } }
+/* Above the page wash, behind the cards. */
+.petals { position: fixed; inset: 0; z-index: 2; pointer-events: none; }
+@media (max-width: 480px) {
+    .greeter { gap: 14px; }
+    .greeter-mascot img { width: 78px; height: 77px; }
+    .greeter-title { font-size: 1.9rem; }
+    .greeter .greeter-bubble { font-size: 0.92rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .greeter-mascot.is-hopping { animation: none; }
+}
+
+/* Shop listings as stickers (add listing-grid--stickers to a listing grid) */
+.content-card ul.listing-grid--stickers { gap: 26px 22px; padding: 8px 4px; }
+.listing-grid--stickers li { --tilt: -2deg; position: relative; padding: 9px 9px 14px; background: #FFFFFF; border: 1px solid #F3C6D2; border-radius: 16px; box-shadow: 0 3px 8px rgba(107, 58, 91, 0.18); text-align: center; transform: rotate(var(--tilt)); transform-origin: 50% 0; transition: box-shadow 0.2s ease, translate 0.2s ease; }
+.listing-grid--stickers li:nth-child(even) { --tilt: 2deg; }
+.listing-grid--stickers li:nth-child(3n) { --tilt: -1deg; }
+.listing-grid--stickers img { border: 0; border-radius: 10px; margin-bottom: 8px; }
+/* The whole sticker is clickable, not only the picture and name. */
+.listing-grid--stickers a::after { content: ''; position: absolute; inset: 0; border-radius: 16px; }
+/* Peeling corner. */
+.listing-grid--stickers li::after { content: ''; position: absolute; right: -1px; bottom: -1px; width: 0; height: 0; border-radius: 10px 0 15px 0; background: linear-gradient(315deg, #FDF0F4 50%, #F3C6D2 50%, #FFFFFF 75%); box-shadow: -2px -2px 5px rgba(107, 58, 91, 0.18); pointer-events: none; transition: width 0.2s ease, height 0.2s ease; }
+.listing-grid--stickers li:hover, .listing-grid--stickers li:focus-within { translate: 0 -5px; box-shadow: 0 10px 20px rgba(107, 58, 91, 0.24); animation: swing 0.7s ease; }
+.listing-grid--stickers li:hover::after, .listing-grid--stickers li:focus-within::after { width: 26px; height: 26px; }
+.listing-grid--stickers li:focus-within { outline: 3px solid #8B4A6B; outline-offset: 3px; }
+@keyframes swing {
+    0%, 100% { transform: rotate(var(--tilt)); }
+    25% { transform: rotate(4deg); }
+    55% { transform: rotate(-3deg); }
+    80% { transform: rotate(1deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .listing-grid--stickers li { transition: none; }
+    .listing-grid--stickers li::after { transition: none; }
+    .listing-grid--stickers li:hover, .listing-grid--stickers li:focus-within { animation: none; translate: none; }
 }

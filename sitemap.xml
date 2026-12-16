@@ -21,28 +21,53 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://poofcakes.com/games/</loc>
+    <loc>https://poofcakes.com/guides/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://poofcakes.com/games/key-pop/</loc>
+    <loc>https://poofcakes.com/guides/japanese-rural-life-adventure/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://poofcakes.com/games/catch-the-sakura/</loc>
+    <loc>https://poofcakes.com/poofpixels/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://poofcakes.com/games/reaction-tap/</loc>
+    <loc>https://poofcakes.com/guides/pixel-puzzle-makeout-league/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://poofcakes.com/games/word-scramble/</loc>
+    <loc>https://poofcakes.com/guides/idle-cave-miner/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/hamster-playground/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/supertotalcarnage/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/shonen-idle-z/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/nick-beard-the-fedora-of-destiny/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/timeline/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

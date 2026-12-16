@@ -1,0 +1,3 @@
+Blob cat emotes from https://github.com/DuckOfDisorder/BlobCats
+Art derived from Volpeon (https://volpeon.ink/) and Google blob emojis.
+Licensed under Apache 2.0, see LICENSE.

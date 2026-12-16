@@ -15,21 +15,31 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/site.css?v=2">
+    <link rel="stylesheet" href="/css/site.css?v=8">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1332697711513038" crossorigin="anonymous"></script>
+    <meta property="og:image" content="https://poofcakes.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
     <div class="container">
-        <nav class="site-nav" aria-label="Main navigation">
-            <a href="/" class="active">Home</a>
-            <a href="/projects/">Projects</a>
-            <a href="/games/">Mini Games</a>
-        </nav>
+        <script src="/js/nav.js"></script>
+        <noscript><nav class="site-nav" aria-label="Main navigation"><a href="/">Home</a></nav></noscript>
 
         <header class="header header--home">
             <div class="hero-card">
                 <div class="hero-card-intro">
+                    <div class="greeter">
+                        <button type="button" class="greeter-mascot" aria-label="Pat Poofhead">
+                            <img src="/poofhead.gif" alt="" width="104" height="102">
+                        </button>
+                        <div>
+                            <h1 class="greeter-title">Poofcakes</h1>
+                            <p class="greeter-bubble" aria-live="polite">Hi, welcome in! <img class="emote" src="/emotes/BlobCat_Happie.png" alt="😊" width="22" height="22"></p>
+                        </div>
+                    </div>
                     <p class="intro-text">
                         Welcome! I'm Poofcakes, a developer and content creator who builds free browser-based tools for games I love.
                         Most of them started the same way: I noticed something missing while playing, some tracker or database
@@ -68,128 +78,52 @@
             </div>
         </header>
 
-        <section class="timeline-section" aria-labelledby="timeline-heading">
-            <h1 class="section-title section-title-with-mascot" id="timeline-heading">
-                <span>a little summary of me</span>
-                <img src="/poofhead.gif" alt="Poofcakes mascot" class="poofhead poofhead--section">
-            </h1>
+        <section class="content-card home-block" aria-labelledby="shop-heading">
+            <h2 id="shop-heading">poofpixels</h2>
+            <p>I also make fuse bead art, mostly game sprites, as magnets and keychains. You can order from my Etsy shop, or commission me to make your own character or a favourite sprite.</p>
+            <ul class="listing-grid listing-grid--stickers">
+                <li><a href="https://poofpixels.etsy.com/listing/4568390423/maplestory-mini-mobs-pixel-art-handmade" target="_blank" rel="noopener noreferrer"><img src="https://i.etsystatic.com/66126080/r/il/eb4d54/8523950785/il_340x270.8523950785_3dxb.jpg" alt="" width="340" height="270" loading="lazy">MapleStory mini mobs</a><span class="post-meta">Listed 27 Nov 2026</span></li>
+                <li><a href="https://poofpixels.etsy.com/listing/4568877978/maplestory-custom-character-handmade" target="_blank" rel="noopener noreferrer"><img src="https://i.etsystatic.com/66126080/r/il/5bb0e4/8845594808/il_340x270.8845594808_h4lf.jpg" alt="" width="340" height="270" loading="lazy">MapleStory custom character</a><span class="post-meta">Listed 11 Nov 2026</span></li>
+                <li><a href="https://poofpixels.etsy.com/listing/4568886785/souls-remnant-custom-character-pixel-art" target="_blank" rel="noopener noreferrer"><img src="https://i.etsystatic.com/66126080/r/il/5c24f2/8582455875/il_340x270.8582455875_ho7q.jpg" alt="" width="340" height="270" loading="lazy">Soul&#x27;s Remnant custom character</a><span class="post-meta">Listed 29 Oct 2026</span></li>
+                <li><a href="https://poofpixels.etsy.com/listing/4568850189/souls-remnant-villagers-mobs-items" target="_blank" rel="noopener noreferrer"><img src="https://i.etsystatic.com/66126080/r/il/5bcdc8/8534394362/il_340x270.8534394362_55cy.jpg" alt="" width="340" height="270" loading="lazy">Soul&#x27;s Remnant villagers, mobs and items</a><span class="post-meta">Listed 16 Sep 2026</span></li>
+                <li><a href="https://poofpixels.etsy.com/listing/4568861679/zelda-pixel-sprites-handmade-fuse-bead" target="_blank" rel="noopener noreferrer"><img src="https://i.etsystatic.com/66126080/r/il/435e65/8476240424/il_340x270.8476240424_8g4b.jpg" alt="" width="340" height="270" loading="lazy">Zelda sprites: Link and ocarina</a><span class="post-meta">Listed 16 Sep 2026</span></li>
+            </ul>
+            <p class="home-actions">
+                <a class="btn" href="https://poofpixels.etsy.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-etsy"></i> Etsy shop</a>
+                <a class="btn" href="/poofpixels/">Commissions</a>
+                <a class="btn btn-secondary" href="https://www.instagram.com/poofpixels" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a>
+                <a class="btn btn-secondary" href="https://www.tiktok.com/@poofpixels" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i> TikTok</a>
+                <a class="btn btn-secondary" href="https://pixels.poofcakes.com/" target="_blank" rel="noopener noreferrer">Bead pattern maker</a>
+            </p>
+        </section>
 
-            <div class="timeline-wrap">
-                <ul class="timeline-legend" aria-label="Timeline entry types">
-                    <li><span class="timeline-legend-dot timeline-legend-dot--school"></span> Academics</li>
-                    <li><span class="timeline-legend-dot timeline-legend-dot--project"></span> Web projects</li>
-                    <li><span class="timeline-legend-dot timeline-legend-dot--capsule"></span> Time capsule</li>
-                </ul>
-
-                <div class="chrono-timeline" aria-label="Timeline from 2014 to 2027">
-                    <div class="chrono-lane chrono-lane--edu" aria-label="Education">
-                        <div class="chrono-edu-span chrono-edu-span--postdoc">
-                            <span class="chrono-edu-dates">2026 – Present</span>
-                            <span class="chrono-edu-label">Postdoc</span>
-                            <span class="chrono-edu-note">Now I'm 30 and old and grey.</span>
-                        </div>
-                        <div class="chrono-edu-span chrono-edu-span--phd">
-                            <span class="chrono-edu-dates">2023 – 2026</span>
-                            <span class="chrono-edu-label">PhD</span>
-                            <span class="chrono-edu-note">Research focused on human genetics and immunity.</span>
-                        </div>
-                        <div class="chrono-edu-span chrono-edu-span--master">
-                            <span class="chrono-edu-dates">2020 – 2023</span>
-                            <span class="chrono-edu-label">Master's</span>
-                            <span class="chrono-edu-note">COVID-era grad school, focused on machine and deep learning.</span>
-                        </div>
-                        <div class="chrono-edu-span chrono-edu-span--job">
-                            <span class="chrono-edu-dates">2018 – 2020</span>
-                            <span class="chrono-edu-label">a job in genetics</span>
-                        </div>
-                        <div class="chrono-edu-span chrono-edu-span--bachelor">
-                            <span class="chrono-edu-dates">2014 – 2018</span>
-                            <span class="chrono-edu-label">Bachelor's</span>
-                            <span class="chrono-edu-note">This is when the coding world opened up for me, and I learned languages such as Python, R and Java.</span>
-                        </div>
-                    </div>
-
-                    <div class="chrono-axis" aria-hidden="true">
-                        <span class="chrono-year-label chrono-year-label--2027">2027</span>
-                        <span class="chrono-year-label chrono-year-label--2026">2026</span>
-                        <span class="chrono-year-label chrono-year-label--2025">2025</span>
-                        <span class="chrono-year-label chrono-year-label--2024">2024</span>
-                        <span class="chrono-year-label chrono-year-label--2023">2023</span>
-                        <span class="chrono-year-label chrono-year-label--2022">2022</span>
-                        <span class="chrono-year-label chrono-year-label--2021">2021</span>
-                        <span class="chrono-year-label chrono-year-label--2020">2020</span>
-                        <span class="chrono-year-label chrono-year-label--2019">2019</span>
-                        <span class="chrono-year-label chrono-year-label--2018">2018</span>
-                        <span class="chrono-year-label chrono-year-label--2017">2017</span>
-                        <span class="chrono-year-label chrono-year-label--2016">2016</span>
-                        <span class="chrono-year-label chrono-year-label--2015">2015</span>
-                        <span class="chrono-year-label chrono-year-label--2014">2014</span>
-                    </div>
-
-                    <div class="chrono-lane chrono-lane--events" aria-label="Projects and time capsule">
-                        <article class="chrono-event chrono-event--project chrono-event--archived" style="--ty: var(--t2025); --slot: 2">
-                            <span class="vtimeline-archived-badge">Archived</span>
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">Dec 2025 – Jul 2026</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://bpevents.poofcakes.com/" target="_blank" rel="noopener noreferrer">BP:SR Event Tracker</a>
-                            </h3>
-                            <p class="chrono-event-desc">Event schedules for Blue Protocol: Star Resonance. Still online, no longer updated.</p>
-                        </article>
-
-                        <article class="chrono-event chrono-event--project" style="--ty: var(--t2026); --slot: 0">
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">Aug 2026</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://sr-gifts.poofcakes.com/" target="_blank" rel="noopener noreferrer">Soul's Remnant NPC Gifts Guide</a>
-                            </h3>
-                            <p class="chrono-event-desc">Crowdsourced villager gift preferences for Soul's Remnant.</p>
-                        </article>
-
-                        <article class="chrono-event chrono-event--project" style="--ty: var(--t2026); --slot: 1">
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">June 2026</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://pixels.poofcakes.com/" target="_blank" rel="noopener noreferrer">poofpixels</a>
-                            </h3>
-                            <p class="chrono-event-desc">Fuse bead craft brand and pattern generator.</p>
-                        </article>
-                        <article class="chrono-event chrono-event--project" style="--ty: var(--t2026); --slot: 2">
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">Apr 2026</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://wzbrowser.poofcakes.com/" target="_blank" rel="noopener noreferrer">wzbrowser</a>
-                            </h3>
-                            <p class="chrono-event-desc">Browse MapleStory WZ files locally in the browser.</p>
-                        </article>
-
-                        <article class="chrono-event chrono-event--project chrono-event--archived" style="--ty: var(--t2025); --slot: 3">
-                            <span class="vtimeline-archived-badge">Paused</span>
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">Aug 2025 – Aug 2026</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://wakfudb.poofcakes.com" target="_blank" rel="noopener noreferrer">WakfuDB</a>
-                            </h3>
-                            <p class="chrono-event-desc">Searchable Wakfu encyclopedia for items, monsters, and crafting. Paused from 26 Aug 2026; looking for alternative hosting.</p>
-                        </article>
-
-                        <article class="chrono-event chrono-event--capsule" style="--ty: var(--t2019); --slot: 0">
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">Circa 2018–2019</span> <span class="vtimeline-archive-badge">Wayback Machine</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://web.archive.org/web/20191101010153/https://mapleunity.com/" target="_blank" rel="noopener noreferrer">mapleunity.com</a>
-                            </h3>
-                            <p class="chrono-event-desc">Not a webtool, just a v62 GMS MapleStory private server. ❤️</p>
-                        </article>
-
-                        <article class="chrono-event chrono-event--capsule" style="--ty: var(--t2018); --slot: 0">
-                            <p class="chrono-event-meta"><span class="chrono-event-dates">Circa 2017–2018</span> <span class="vtimeline-archive-badge">Wayback Machine</span></p>
-                            <h3 class="chrono-event-title">
-                                <a href="https://web.archive.org/web/20180919222255/https://poof.ml/" target="_blank" rel="noopener noreferrer">poof.ml</a>
-                            </h3>
-                            <p class="chrono-event-desc">A MapleLegends library frozen in amber. The shitty PHP site that started all the other ones, and was the inspiration for this current page's looks.</p>
-                        </article>
-                    </div>
-                </div>
-
-                <p class="timeline-cta">
-                    <a href="/projects/" class="btn">View All Projects</a>
-                </p>
-            </div>
+        <section class="content-card home-block blog" aria-labelledby="home-guides-heading">
+            <h2 id="home-guides-heading">Latest guides</h2>
+            <article class="entry">
+                <img class="guide-icon" src="https://images.steamusercontent.com/ugc/13675532646387930637/2DA7F3DF805F39BEEC2F9DACF6366D9C72CDA603/?imw=200&amp;imh=200&amp;ima=fit" alt="" width="72" height="72" loading="lazy">
+                <p class="post-meta">16 Dec 2026 <span class="steam-tag"><i class="fab fa-steam" aria-hidden="true"></i> Steam guide</span></p>
+                <h3><a href="/guides/japanese-rural-life-adventure/">Japanese Rural Life Adventure: All 27 cats</a></h3>
+                <p>Maps, hours, favourite food and toys, with a checklist saved in your browser.</p>
+            </article>
+            <article class="entry">
+                <img class="guide-icon" src="https://images.steamusercontent.com/ugc/10172224434662049946/CDF753640A0025E9D1FAF010BA30D75F48D854E9/?imw=200&amp;imh=200&amp;ima=fit" alt="" width="72" height="72" loading="lazy">
+                <p class="post-meta">10 Jun 2025 <span class="steam-tag"><i class="fab fa-steam" aria-hidden="true"></i> Steam guide</span></p>
+                <h3><a href="/guides/pixel-puzzle-makeout-league/">Pixel Puzzle Makeout League: 100% achievements</a></h3>
+                <p>A walkthrough for unlocking every achievement.</p>
+            </article>
+            <article class="entry">
+                <img class="guide-icon" src="https://images.steamusercontent.com/ugc/40066545353965876/5DC4D549EEE4CF71556375C38578B262547637A8/?imw=200&amp;imh=200&amp;ima=fit" alt="" width="72" height="72" loading="lazy">
+                <p class="post-meta">17 Dec 2024 <span class="steam-tag"><i class="fab fa-steam" aria-hidden="true"></i> Steam guide</span></p>
+                <h3><a href="/guides/idle-cave-miner/">Idle Cave Miner: Upgrade characters</a></h3>
+                <p>The most difficult achievements are to upgrade your characters since it takes an immense amount of resources. Since you don&#x27;t need to upgrade ALL of them, &quot;just&quot; 20, here are the resources required for specific characters so you can choose your 20 to do.</p>
+            </article>
+            <article class="entry">
+                <img class="guide-icon" src="https://images.steamusercontent.com/ugc/40066545348684372/ED73404654B25B570F07D505CC06FA174879736D/?imw=200&amp;imh=200&amp;ima=fit" alt="" width="72" height="72" loading="lazy">
+                <p class="post-meta">14 Dec 2024 <span class="steam-tag"><i class="fab fa-steam" aria-hidden="true"></i> Steam guide</span></p>
+                <h3><a href="/guides/hamster-playground/">Hamster Playground: 100% achievements</a></h3>
+                <p>A guide on how to get all the achievements. I noticed how rare the achievements are, so I thought maybe people need some help with getting them.</p>
+            </article>
+            <p class="home-actions"><a class="btn" href="/guides/">All guides</a></p>
         </section>
 
         <section class="home-faq" aria-labelledby="faq-heading">
@@ -198,23 +132,23 @@
                 <div class="faq-list">
                     <details class="faq-item">
                         <summary>What does Poofcakes mean?</summary>
-                        <p>I literally used a random name generator when I was like 14, and that's what I've stuck with since then. 😅</p>
+                        <p>I literally used a random name generator when I was like 14, and that's what I've stuck with since then. <img class="emote" src="/emotes/BlobCat_NervousSweating.png" alt="😅" width="22" height="22"></p>
                     </details>
                     <details class="faq-item">
                         <summary>Is this your full-time job?</summary>
-                        <p>Nope. I'm a bioinformatics researcher by day. The game tools are a hobby I build in my spare time because I wanted them to exist. 😊</p>
+                        <p>Nope. I'm a bioinformatics researcher by day. The game tools are a hobby I build in my spare time because I wanted them to exist. <img class="emote" src="/emotes/BlobCat_Happie.png" alt="😊" width="22" height="22"></p>
                     </details>
                     <details class="faq-item">
                         <summary>Can I request a tool or report a bug?</summary>
-                        <p>Yes please. 🙏 <a href="https://discord.gg/DrB9GYM" target="_blank" rel="noopener noreferrer">Discord</a> is the best place for that. I read everything. 🙂</p>
+                        <p>Yes please. <img class="emote" src="/emotes/BlobCat_BlushPlead.png" alt="🙏" width="22" height="22"> <a href="https://discord.gg/DrB9GYM" target="_blank" rel="noopener noreferrer">Discord</a> is the best place for that. I read everything. <img class="emote" src="/emotes/BlobCat_Cozy.png" alt="🙂" width="22" height="22"></p>
                     </details>
                     <details class="faq-item">
                         <summary>Do your tools upload my files or data?</summary>
-                        <p>Where I can help it, no. Most tools run in your browser and keep things on your machine. If a project works differently, its page says so. 😌</p>
+                        <p>Where I can help it, no. Most tools run in your browser and keep things on your machine. If a project works differently, its page says so. <img class="emote" src="/emotes/BlobCat_Enjoy.png" alt="😌" width="22" height="22"></p>
                     </details>
                     <details class="faq-item">
                         <summary>Are these tools free?</summary>
-                        <p>Yes. No paywalls, no ads, no account required for the browser tools. 😊 Tips are always welcome on <a href="https://ko-fi.com/poofcakes" target="_blank" rel="noopener noreferrer">Ko-fi</a> if you want to support the work. I put a lot of time into some of these tools. 🥰</p>
+                        <p>Yes. No paywalls, no ads, no account required for the browser tools. <img class="emote" src="/emotes/BlobCat_Aww.png" alt="😊" width="22" height="22"> Tips are always welcome on <a href="https://ko-fi.com/poofcakes" target="_blank" rel="noopener noreferrer">Ko-fi</a> if you want to support the work. I put a lot of time into some of these tools. <img class="emote" src="/emotes/BlobCat_HeartHug.png" alt="🥰" width="22" height="22"></p>
                     </details>
                 </div>
             </div>
@@ -231,5 +165,6 @@
 
     <div class="footer-decoration" aria-hidden="true"></div>
     <script src="/js/site.js"></script>
+    <script src="/js/home.js?v=1"></script>
 </body>
 </html>

@@ -1,0 +1,18 @@
+.panel { background: rgba(255,255,255,0.96); border: 2px solid #F3C6D2; border-radius: 18px; padding: 28px 32px; margin-bottom: 24px; color: #2C3E50; line-height: 1.6; }
+.panel h1, .panel h2, .panel h3, .panel h4 { font-family: 'Fredoka One', cursive; font-weight: 400; margin-bottom: 10px; }
+.panel h1 { font-size: 2rem; }
+.panel p { margin-bottom: 12px; }
+.panel a:not(.btn) { color: #8B4A6B; font-weight: 700; }
+.jump a { display: inline-block; margin-right: 10px; }
+.guide-body { white-space: normal; overflow-wrap: anywhere; }
+.guide-body ul, .guide-body ol { margin: 0 0 12px 24px; }
+.guide-body::after { content: ''; display: block; clear: both; }
+.guide-body img { max-width: 100%; height: auto; border-radius: 6px; margin: 4px 10px 4px 0; vertical-align: middle; }
+.guide-body img.g-thumb { max-width: 200px; }
+.table-wrap { clear: both; overflow-x: auto; margin: 12px 0; }
+.table-wrap table { border-collapse: collapse; min-width: 100%; }
+.table-wrap th, .table-wrap td { border: 1px solid #F3C6D2; padding: 6px 10px; text-align: left; vertical-align: top; overflow-wrap: normal; }
+.table-wrap th { background: #FFEFF5; }
+.table-wrap img { max-width: none; }
+.table-wrap img.g-thumb { max-width: 64px; }
+@media (max-width: 768px) { .panel { padding: 20px 16px; } }
