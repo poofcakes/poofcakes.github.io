@@ -1,1 +1,5 @@
 .cursor/rules/
+_site/
+.jekyll-cache/
+Gemfile.lock
+.claude/launch.json

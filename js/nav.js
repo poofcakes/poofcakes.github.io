@@ -6,7 +6,7 @@
         ['/', 'Home'],
         ['/projects/', 'Projects'],
         ['/guides/', 'Guides'],
-        ['/poofpixels/', 'poofpixels'],
+        ['/poofpixels/', 'Poofpixels'],
         ['/timeline/', 'Timeline']
     ];
     var path = location.pathname.replace(/index\.html$/, '');

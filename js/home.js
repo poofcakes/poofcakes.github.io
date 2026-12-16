@@ -1,4 +1,4 @@
-// Homepage extras: the talking Poofhead and the falling petals.
+// Site extras: falling sakura, and the talking Poofhead on the homepage.
 (function () {
     // Edit these to change what Poofhead says: [text, emote file, fallback emoji].
     var lines = [
@@ -36,9 +36,8 @@
     canvas.setAttribute('aria-hidden', 'true');
     document.body.appendChild(canvas);
 
-    // One petal as pixels: 1 = body, 2 = highlight.
-    var shape = ['01100', '12210', '12211', '01111', '00110'];
-    var colors = [['#f6a9c0', '#ffd9e4'], ['#ee8fae', '#fbc4d5'], ['#ffc2d2', '#ffedf2']];
+    var flower = new Image();
+    flower.src = '/pixels/sakura-flower.png';
     var petals = [];
     var width, height, frame, last;
 
@@ -46,12 +45,11 @@
         return {
             x: Math.random() * width,
             y: y,
-            size: Math.random() < 0.4 ? 4 : 3,
+            scale: Math.random() < 0.3 ? 1 : 2,
             fall: 18 + Math.random() * 22,  // px per second
             drift: 6 + Math.random() * 14,
             sway: 10 + Math.random() * 25,
-            phase: Math.random() * 6.28,
-            color: colors[Math.floor(Math.random() * colors.length)]
+            phase: Math.random() * 6.28
         };
     }
 
@@ -67,6 +65,7 @@
         var dt = last ? Math.min((time - last) / 1000, 0.05) : 0;
         last = time;
         ctx.clearRect(0, 0, width, height);
+        ctx.imageSmoothingEnabled = false; // resizing the canvas turns this back on
         petals.forEach(function (p, i) {
             p.y += p.fall * dt;
             p.x += p.drift * dt;
@@ -76,15 +75,9 @@
             }
             var x = Math.round(p.x + Math.sin(p.phase) * p.sway);
             var y = Math.round(p.y);
-            var flip = Math.sin(p.phase * 1.7) < 0;
-            shape.forEach(function (row, r) {
-                for (var c = 0; c < row.length; c++) {
-                    var v = row[flip ? row.length - 1 - c : c];
-                    if (v === '0') continue;
-                    ctx.fillStyle = p.color[v - 1];
-                    ctx.fillRect(x + c * p.size, y + r * p.size, p.size, p.size);
-                }
-            });
+            if (flower.naturalWidth) {
+                ctx.drawImage(flower, x, y, flower.naturalWidth * p.scale, flower.naturalHeight * p.scale);
+            }
         });
         frame = requestAnimationFrame(draw);
     }

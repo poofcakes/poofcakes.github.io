@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+    {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+    {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
+    {% if page.canonical %}<link rel="canonical" href="{{ page.canonical }}">{% endif %}
+    {% if page.og_title %}<meta property="og:title" content="{{ page.og_title }}">{% endif %}
+    {% if page.og_description %}<meta property="og:description" content="{{ page.og_description }}">{% endif %}
+    {% if page.og_url %}<meta property="og:url" content="{{ page.og_url }}">{% endif %}
+    {% if page.og_type %}<meta property="og:type" content="{{ page.og_type }}">{% endif %}
+    <meta property="og:image" content="https://poofcakes.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css?v=25">
+    {% for style in page.styles %}<link rel="stylesheet" href="{{ style }}">{% endfor %}
+    {% unless page.no_ads %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1332697711513038" crossorigin="anonymous"></script>{% endunless %}
+</head>
+<body>
+
+    <div class="peekers" aria-hidden="true"><img src="/maple/orange-mushroom.gif" alt="" width="63" height="61"><img class="floater" src="/maple/star-pixie.gif" alt="" width="57" height="58"></div>
+
+    <div class="window">
+    <div class="window-bar" aria-hidden="true">
+        <span class="window-dots"><i></i><i></i><i></i></span>
+        <span class="window-address">poofcakes.com{% if page.url != "/" and page.url != "/404.html" %}{{ page.url }}{% endif %}</span>
+    </div>
+    <div class="container">
+        <script src="/js/nav.js"></script>
+        <noscript><nav class="site-nav" aria-label="Main navigation"><a href="/">Home</a></nav></noscript>
+        <div class="scene" aria-hidden="true"><img src="/maple/drumming-bunny.gif" alt="" width="37" height="54"><img src="/maple/ribbon-pig.gif" alt="" width="69" height="53"><img src="/maple/tick-tock.gif" alt="" width="61" height="71"><img src="/maple/jr-pepe.gif" alt="" width="33" height="36"><img src="/maple/bloctopus.gif" alt="" width="47" height="92"></div>
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track"><span>free game tools <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/pixels/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/pixels/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> free game tools <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/pixels/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/pixels/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> </span><span>free game tools <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/pixels/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/pixels/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> free game tools <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/pixels/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/pixels/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/pixels/heart.gif" alt="" width="16" height="16"> </span></div>
+        </div>
+
+{{ content }}
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Poofcakes. All rights reserved. MapleStory art &copy; Nexon.</p>
+        <div class="footer-links">
+            <a href="/privacy/">Privacy Policy</a>
+            <a href="/terms/">Terms of Use</a>
+        </div>
+        <picture class="crawler" aria-hidden="true"><source srcset="/maple/red-snail-still.png" media="(prefers-reduced-motion: reduce)"><img src="/maple/red-snail.gif" alt="" width="44" height="34"></picture>
+    </footer>
+    </div>
+
+    <div class="footer-decoration" aria-hidden="true"></div>
+    {% for script in page.scripts %}<script src="{{ script }}"></script>{% endfor %}
+    <script src="/js/home.js?v=4"></script>
+</body>
+</html>
