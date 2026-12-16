@@ -37,7 +37,7 @@
     document.body.appendChild(canvas);
 
     var flower = new Image();
-    flower.src = '/pixels/sakura-flower.png';
+    flower.src = '/deco/sakura-flower.png';
     var petals = [];
     var width, height, frame, last;
 
