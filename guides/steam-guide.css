@@ -3,7 +3,9 @@
 .panel h1 { font-size: 2rem; }
 .panel p { margin-bottom: 12px; }
 .panel a:not(.btn) { color: #8B4A6B; font-weight: 700; }
-.jump a { display: inline-block; margin-right: 10px; }
+.jump { position: sticky; top: 8px; z-index: 5; margin: 0 24px 24px; padding: 8px 16px; background: rgba(255,255,255,0.97); border: 2px solid #8B4A6B; border-radius: 14px; font-weight: 700; color: #2C3E50; }
+.jump a { display: inline-block; margin-right: 12px; padding: 4px 0; color: #8B4A6B; }
+html { scroll-padding-top: 80px; }
 .guide-body { white-space: normal; overflow-wrap: anywhere; }
 .guide-body ul, .guide-body ol { margin: 0 0 12px 24px; }
 .guide-body::after { content: ''; display: block; clear: both; }
@@ -14,5 +16,8 @@
 .table-wrap th, .table-wrap td { border: 1px solid #F3C6D2; padding: 6px 10px; text-align: left; vertical-align: top; overflow-wrap: normal; }
 .table-wrap th { background: #FFEFF5; }
 .table-wrap img { max-width: none; }
-.table-wrap img.g-thumb { max-width: 64px; }
-@media (max-width: 768px) { .panel { padding: 20px 16px; } }
+.table-wrap img.g-thumb { max-width: 360px; }
+.table-wrap img.g-orig { max-width: 40px; max-height: 40px; }
+.guide-body img.g-full { max-width: min(100%, 420px); }
+@media (max-width: 768px) { .panel { padding: 20px 16px; } .jump { top: 0; margin-inline: 12px; padding: 6px 12px; } .jump a { min-height: 32px; } html { scroll-padding-top: 100px; } }
+@media (max-height: 500px) { .jump { position: static; } }

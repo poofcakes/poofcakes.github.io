@@ -7,12 +7,15 @@ body { overflow-x: clip; }
 .panel p, .panel ul { margin-bottom: 10px; }
 .panel ul { padding-left: 20px; }
 .panel a { color: #8B4A6B; font-weight: 700; text-underline-offset: 3px; }
-.jump a { display: inline-block; margin-right: 14px; padding: 4px 0; }
+.toolbar .jump { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 0 14px; font-size: .95rem; }
+.jump a { padding: 2px 0; }
+.emoji { display: inline-block; width: 32px; text-align: center; font-size: 1.35rem; line-height: 1; flex: none; }
+.list th[scope="row"] .emoji { width: auto; margin-right: 8px; }
 .warn { font-weight: 700; color: #9B1C31; }
 .hint { font-size: .9rem; color: #555; }
 
 .toolbar { position: sticky; top: 8px; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px;
-  background: #fff; border: 2px solid #8B4A6B; border-radius: 14px; padding: 10px 18px; margin-bottom: 24px; }
+  background: #fff; border: 2px solid #8B4A6B; border-radius: 14px; padding: 10px 18px; margin: 0 24px 24px; }
 .progress { font-size: 1.1rem; margin-right: auto; }
 select, button { font: inherit; color: #333; background: #fff; border: 2px solid #8B4A6B; border-radius: 8px; padding: 6px 10px; min-height: 40px; }
 button { cursor: pointer; font-weight: 700; color: #8B4A6B; }
@@ -32,8 +35,9 @@ thead th { color: #8B4A6B; border-bottom: 2px solid #8B4A6B; }
 .portrait--none { display: grid; place-items: center; aspect-ratio: 680 / 492; background: #F7EFF2; font-weight: 400; font-size: .85rem; color: #555; }
 .name { font-size: 1.15rem; color: #8B4A6B; }
 .jp { font-weight: 400; color: #555; }
-.hours { font-size: 1.15rem; font-weight: 700; white-space: nowrap; }
-.hours span { display: block; }
+.hours { font-size: 1.05rem; font-weight: 700; margin-top: 6px; }
+.hours span { display: inline-block; margin-right: 12px; white-space: nowrap; }
+.hours::before { content: "Hours: "; font-weight: 400; color: #555; }
 .unlock { font-size: .9rem; font-weight: 700; margin-top: 8px; }
 .check { display: flex; align-items: center; gap: 8px; min-height: 40px; cursor: pointer; }
 .check:has(:checked) span { text-decoration: line-through; color: #555; }
@@ -53,7 +57,7 @@ tr.got { color: #555; background: #EAF6EF; }
   .panel { padding: 16px; }
   .panel h1 { font-size: 1.5rem; }
   html { scroll-padding-top: 120px; }
-  .toolbar { top: 0; gap: 4px 12px; padding: 6px 10px; font-size: .9rem; }
+  .toolbar { top: 0; margin-inline: 12px; gap: 4px 12px; padding: 6px 10px; font-size: .9rem; }
   .progress { font-size: 1rem; }
   thead { display: none; }
   table, tbody, tr, th, td { display: block; width: 100%; }
@@ -61,8 +65,7 @@ tr.got { color: #555; background: #EAF6EF; }
   th, td { border: 0; padding: 6px; }
   td::before { content: attr(data-label); display: block; font-size: .85rem; font-weight: 700; color: #8B4A6B; }
   .cat-name { width: 100%; }
-  .hours span { display: inline-block; margin-right: 16px; }
-  .check, .jump a { min-height: 44px; }
+  .check { min-height: 44px; }
   select, button, .inline { min-height: 44px; }
   .food .season { display: none; }
   .food .season.yes { display: inline-block; width: auto; margin-right: 6px; border-radius: 6px; }
@@ -71,8 +74,8 @@ tr.got { color: #555; background: #EAF6EF; }
   /* Compact cards: one screen or so per cat instead of one long column. */
   tr.cat { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
   tr.cat > th, tr.cat > td { width: auto; min-width: 0; padding: 4px; }
-  tr.cat > th, tr.cat > td[data-label="Where"], tr.cat > td.hours { grid-column: 1 / -1; }
-  tr.cat > td[data-label="Where"]::before, tr.cat > td.hours::before { display: none; }
+  tr.cat > th, tr.cat > td[data-label="Where and hours"] { grid-column: 1 / -1; }
+  tr.cat > td[data-label="Where and hours"]::before { display: none; }
   tr.cat > th { display: flow-root; }
   tr.cat .portrait { float: left; width: 112px; margin: 0 10px 0 0; }
   tr.cat .name, tr.cat .jp, tr.cat .done-mark { display: block; }
@@ -82,6 +85,9 @@ tr.got { color: #555; background: #EAF6EF; }
   .check { gap: 5px; font-size: .9rem; line-height: 1.3; overflow-wrap: break-word; }
   .check span { min-width: 0; }
   .check .icon { width: 22px; height: 22px; }
+  .check .emoji { width: 22px; font-size: 1.1rem; }
+  .toolbar .jump { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
+  .toolbar .jump a { min-height: 32px; display: inline-flex; align-items: center; }
 
   .list tr { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; margin-bottom: 8px; }
   .list tr > th, .list tr > td { width: auto; padding: 2px 4px; }

@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/site.css?v=25">
+    <link rel="stylesheet" href="/css/site.css?v=27">
     {% for style in page.styles %}<link rel="stylesheet" href="{{ style }}">{% endfor %}
     {% unless page.no_ads %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1332697711513038" crossorigin="anonymous"></script>{% endunless %}
 </head>
@@ -34,12 +34,19 @@
         <span class="window-address">poofcakes.com{% if page.url != "/" and page.url != "/404.html" %}{{ page.url }}{% endif %}</span>
     </div>
     <div class="container">
-        <script src="/js/nav.js"></script>
+        <script src="/js/nav.js?v=2"></script>
         <noscript><nav class="site-nav" aria-label="Main navigation"><a href="/">Home</a></nav></noscript>
         <div class="scene" aria-hidden="true"><img src="/maple/drumming-bunny.gif" alt="" width="37" height="54"><img src="/maple/ribbon-pig.gif" alt="" width="69" height="53"><img src="/maple/tick-tock.gif" alt="" width="61" height="71"><img src="/maple/jr-pepe.gif" alt="" width="33" height="36"><img src="/maple/bloctopus.gif" alt="" width="47" height="92"></div>
         <div class="ticker" aria-hidden="true">
             <div class="ticker-track"><span>free game tools <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/deco/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/deco/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> free game tools <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/deco/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/deco/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> </span><span>free game tools <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/deco/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/deco/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> free game tools <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> fuse bead art <img class="px" src="/deco/strawberry.png" alt="" width="16" height="16"> game guides <img class="px" src="/deco/bow.gif" alt="" width="16" height="16"> come say hi on Discord <img class="px" src="/deco/heart.gif" alt="" width="16" height="16"> </span></div>
         </div>
+
+{% assign segs = page.url | split: "/" %}{% if segs.size > 1 and page.url != "/404.html" %}{% case segs[1] %}{% when "guides" %}{% assign sec = "Guides" %}{% when "projects" %}{% assign sec = "Projects" %}{% when "pixel-archive" %}{% assign sec = "Pixel Archive" %}{% when "timeline" %}{% assign sec = "Timeline" %}{% when "privacy" %}{% assign sec = "Privacy Policy" %}{% when "terms" %}{% assign sec = "Terms of Use" %}{% else %}{% assign sec = segs[1] | capitalize %}{% endcase %}
+        <nav class="crumbs" aria-label="Breadcrumb"><ol>
+            <li><a href="/">Home</a></li>
+            {% if segs.size > 2 %}<li><a href="/{{ segs[1] }}/">{{ sec }}</a></li>
+            <li aria-current="page">{{ page.og_title | default: page.title | replace: " - Poofcakes", "" }}</li>{% else %}<li aria-current="page">{{ sec }}</li>{% endif %}
+        </ol></nav>{% endif %}
 
 {{ content }}
     </div>
@@ -56,6 +63,6 @@
 
     <div class="footer-decoration" aria-hidden="true"></div>
     {% for script in page.scripts %}<script src="{{ script }}"></script>{% endfor %}
-    <script src="/js/home.js?v=5"></script>
+    <script src="/js/home.js?v=7"></script>
 </body>
 </html>

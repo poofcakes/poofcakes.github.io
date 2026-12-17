@@ -1,0 +1,31 @@
+/* Guides imported from the MapleLegends forum. Builds on steam-guide.css. */
+.forum-guide .guide-body { line-height: 1.7; }
+.forum-guide .guide-body img { max-width: min(100%, 520px); margin: 2px 4px 2px 0; }
+.forum-guide .table-wrap img { max-width: 160px; }
+.forum-guide .indent { padding-left: 24px; }
+.forum-guide hr { border: 0; border-top: 2px solid #F3C6D2; margin: 28px 0; }
+.forum-guide blockquote { margin: 12px 0; padding: 8px 14px; border-left: 4px solid #F3C6D2; background: #FFF7FA; }
+.forum-guide details { margin: 8px 0; border: 1px solid #F3C6D2; border-radius: 10px; background: #FFFAFC; }
+.forum-guide details > summary { cursor: pointer; padding: 8px 14px; font-weight: 700; color: #8B4A6B; min-height: 24px; }
+.forum-guide details[open] > summary { border-bottom: 1px solid #F3C6D2; }
+.forum-guide details > :not(summary) { margin-left: 14px; margin-right: 14px; }
+.forum-guide details > :last-child { margin-bottom: 12px; }
+.forum-guide details > summary + * { margin-top: 10px; }
+.forum-guide details details { background: #fff; }
+.forum-guide details:target > summary { background: #FFEFF5; }
+.forum-guide .guide-body img[src*="maplestory.io"] { max-height: 72px; width: auto; }
+.forum-guide .loc-tools { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin: 16px 0 8px; }
+.forum-guide .loc-tools label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; color: #8B4A6B; font-size: .9rem; }
+.forum-guide .loc-tools input, .forum-guide .loc-tools select, .forum-guide .loc-tools button { font: inherit; min-height: 40px; padding: 6px 10px; border: 2px solid #8B4A6B; border-radius: 8px; background: #fff; color: #333; }
+.forum-guide .loc-tools button { cursor: pointer; font-weight: 700; color: #8B4A6B; }
+.forum-guide .loc-group { margin-top: 20px; }
+.forum-guide .loc-group h2 { font-size: 1.3rem; color: #8B4A6B; margin-bottom: 6px; }
+.forum-guide .loc-icon { max-width: 24px !important; max-height: 24px !important; margin: 0 6px 0 0 !important; vertical-align: middle; }
+.forum-guide .loc-body { padding: 4px 0 8px; }
+.forum-guide [hidden] { display: none !important; }
+.forum-guide .pet-icon { max-width: 40px !important; max-height: 40px !important; width: auto; margin: 0 6px 0 0 !important; vertical-align: middle; }
+.forum-guide .loc-body p { margin-bottom: 6px; }
+.forum-guide details.quest { margin: 18px 0; border: 2px solid #F3C6D2; border-radius: 14px; background: #fff; }
+.forum-guide details.quest > summary { display: flex; align-items: center; padding: 12px 16px; font-family: 'Fredoka One', cursive; font-weight: 400; font-size: 1.25rem; background: #FFEFF5; border-radius: 12px; }
+.forum-guide details.quest[open] > summary { border-bottom: 2px solid #F3C6D2; border-radius: 12px 12px 0 0; }
+.forum-guide details.quest > .loc-body { padding: 8px 16px 14px; }

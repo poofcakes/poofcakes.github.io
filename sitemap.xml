@@ -31,11 +31,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://poofcakes.com/poofpixels/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://poofcakes.com/guides/pixel-puzzle-makeout-league/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -67,6 +62,36 @@
   </url>
   <url>
     <loc>https://poofcakes.com/timeline/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/maplelegends-halloween-haunted-mansion/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/maplelegends-christmas-happyville/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/maplelegends-set-effects/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/maplelegends-pets/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/maplelegends-eraser-quests/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://poofcakes.com/guides/maplelegends-how-to-get-to/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
