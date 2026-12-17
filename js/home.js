@@ -38,8 +38,8 @@
     document.body.appendChild(canvas);
 
     var xmas = new Date().getMonth() === 11 || /[?&]xmas\b/.test(location.search);
-    var xmasFiles = ['snowflake', 'snowflake', 'snowflake', 'tree', 'stocking', 'candy-cane', 'gift', 'holly', 'wreath', 'gingerbread', 'santa'];
-    var sprites = (xmas ? xmasFiles.map(function (n) { return '/deco/xmas/' + n + '.gif'; }) : ['/deco/sakura-flower.png']).map(function (src) {
+    var xmasFiles = ['tree.png', 'candy-cane.gif', 'gift.gif', 'stocking.png', 'wreath.gif', 'gingerbread.gif', 'santa.png', 'holly.gif'];
+    var sprites = (xmas ? xmasFiles.map(function (n) { return '/deco/xmas/' + n; }) : ['/deco/sakura-flower.png']).map(function (src) {
         var img = new Image();
         img.src = src;
         return img;
@@ -48,7 +48,8 @@
     if (xmas) {
         // Ticker icons: swap the hearts, strawberries and bows for Christmas pixels.
         document.querySelectorAll('.ticker img').forEach(function (img, i) {
-            img.src = '/deco/xmas/' + xmasFiles[(i * 3) % xmasFiles.length] + '.gif';
+            img.src = '/deco/xmas/' + xmasFiles[(i * 3) % xmasFiles.length];
+            img.width = img.height = 20; // the sprites are 20px, so they stay whole-pixel sharp
         });
     }
     var dpr = Math.max(1, Math.round(window.devicePixelRatio || 1));

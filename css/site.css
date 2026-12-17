@@ -1563,3 +1563,5 @@ img.px { image-rendering: pixelated; vertical-align: middle; }
 .crumbs a { color: #8B4A6B; font-weight: 700; text-underline-offset: 3px; }
 .crumbs li[aria-current] { font-weight: 700; }
 @media (max-width: 768px) { .crumbs { padding: 10px 12px 0; font-size: 0.85rem; } }
+
+.ticker img { image-rendering: pixelated; vertical-align: middle; }
